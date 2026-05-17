@@ -1,0 +1,47 @@
+name: Build and Deploy Resume
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build resume
+        run: |
+          docker run --rm \
+            -v ${{ github.workspace }}:/home/yamlresume \
+            --user $(id -u):$(id -g) \
+            yamlresume/yamlresume build resume.yaml
+
+      - name: Prepare deployment
+        run: |
+          mkdir dist
+          cp resume.html dist/index.html
+          cp resume.pdf dist/resume.pdf
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v4
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: 'dist'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
