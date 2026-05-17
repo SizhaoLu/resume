@@ -1,0 +1,271 @@
+---
+content:
+  basics:
+    name: Sizhao Lu M.D., Ph.D.
+    headline: Research Assistant Professor
+    phone: "(402) 957-2436"
+    email: sizhao.lu@gmail.com
+    url: https://sizhaolu.github.io/
+    summary: |
+      - M.D., Ph.D. with 10+ years of experience in molecular biology, transcriptomics, animal models and bioinformatics.
+      - End-to-end research expertise, from wet lab experimentation to computational pipeline development and data analysis.
+      - Proven track record of collaborating across matrixed teams—bridging the gap between wet-lab scientists and clinicians—to translate high-dimensional multi-omic data into actionable mechanistic insights.
+
+  location:
+    address: 12700 E 19th Ave, Mail Stop C281
+    city: Aurora
+    region: Colorado
+    country: United States
+    postalCode: "80045"
+
+  education:
+    - institution: University of Nebraska Medical Center
+      degree: Doctor
+      area: Biochemistry and Molecular Biology
+      startDate: Sep 1, 2010
+      endDate: Aug 1, 2015
+      summary: |
+        - Characterized molecular mechanisms for lipid-mediated regulation of hepcidin expression
+        - Investigated post-transcriptional and transcriptional regulatory pathways
+        - Published findings in Journal of Biological Chemistry
+
+    - institution: Medical College of Qingdao University
+      degree: Bachelor
+      area: Medicine
+      startDate: Sep 1, 2005
+      endDate: Jul 1, 2010
+      
+  work:
+    - name: Division of Renal Diseases and Hypertension, University of Colorado Anschutz Medical Campus
+      position: Research Assistant Professor
+      startDate: Oct 1, 2023
+      endDate: ""
+      summary: |
+        - Focus: Function of perivascular progenitor cells in cardiovascular fibrosis and tumorigenesis
+        - Led multi-omics integration projects combining scRNA-seq, spatial transcriptomics, and ATAC-seq data
+        - Developed and mentored lab members in advanced bioinformatics workflows
+        - Collaborated with cross-functional teams including clinicians and basic scientists
+      keywords:
+        - Molecular Biology
+        - Functional studies
+        - Multi-omics Integration
+        - Team Leadership
+        - Translational Research
+
+    - name: Division of Renal Diseases and Hypertension, University of Colorado Anschutz Medical Campus
+      position: Instructor
+      startDate: Jan 1, 2021
+      endDate: Sep 30, 2023
+      summary: |
+        - Focus: Metabolic reprogramming of vascular smooth muscle cells in injury
+        - Developed a scalable and reproducible image analysis pipeline using Python, Cellpose, and Spatialdata, enabling automated high-throughput quantitative analysis.
+        - Biological data analysis in Python
+      keywords:
+        - Image Analysis
+        - Python
+        - Metabolomics
+        - Automation
+
+    - name: Division of Renal Diseases and Hypertension, University of Colorado Anschutz Medical Campus
+      position: Postdoctoral Fellow
+      startDate: Oct 17, 2015
+      endDate: Dec 31, 2020
+      summary: |
+        - Focus: Function of vascular smooth muscle cells and progenitor cells in vascular remodeling
+        - Quantitative imaging-based fibrosis analysis and transcriptomics pipelines
+        - Advanced statistical analysis using R scripting for biological data interpretation
+      keywords:
+        - Vascular Biology
+        - RNA-seq
+        - Statistical Analysis
+        - R Programming
+
+  languages:
+    - language: English
+      fluency: Full Professional Proficiency
+      keywords: []
+    - language: Chinese
+      fluency: Native or Bilingual Proficiency
+      keywords: []
+
+  skills:
+    - name: Wet Lab
+      level: Master
+      keywords:
+        - Molecular Cloning
+        - Biochemistry
+        - Microscopy
+        - Flow Cytometry
+	
+    - name: Omics Methods
+      level: Expert
+      keywords:
+        - RNA-seq
+        - scRNA-seq
+        - Spatialdata
+        - Metabolomics
+
+    - name: Python Scripting
+      level: Advanced
+      keywords:
+        - Conda
+        - Pandas
+        - Scverse
+        - cellpose
+        - GPU acceleration (Cuda)
+
+    - name: R Scripting
+      level: Advanced
+      keywords:
+        - Tidyr
+        - ggplot2
+        - limma
+        - Seurat
+
+    - name: Linux/Unix
+      level: Advanced
+      keywords:
+        - Bash
+        - Slurm
+        - HPC
+        - Git/GitHub
+        - GEO (NIH)
+
+  awards:
+    - title: Travel Award
+      awarder: UCD Postdoctoral Association
+      date: Apr 2020
+      summary: |
+        The award supported expense to attend Advanced Single Cell RNA-Seq Workshop at UC Davis
+
+    - title: ATVB Travel Award for Young Investigators
+      awarder: American Heart Association
+      date: May 2019
+      summary: |
+        The award supported the travel and expense to attend Vascular Discovery 2019
+
+    - title: Postdoctoral Fellowship Award
+      awarder: American Heart Association
+      date: Jul 2018
+      summary: |
+        The three year funding was awarded to support the investigation of the protective role of PTEN against pathological vascular fibrosis and remodeling
+
+    - title: Graduate Studies Fellowship Scholarship
+      awarder: University of Nebraska Medical Center
+      date: Jan 2012
+      summary: |
+        The award supported the research of iron homeostasis in metabolic syndrome
+
+  publications:
+    - publisher: bioRxiv
+      name: https://doi.org/10.1101/2025.05.30.657094
+      releaseDate: Jun 3, 2025
+      summary: |
+        - Defined the contribution of vascular progenitor cells to the cancer-associated fibroblast pool in a lung cancer model
+        - Discovered that vascular progenitor-specific Klf4 depletion exhibits anti-tumorigenic effects associated with enhanced immune response in the tumor microenvironment
+
+    - publisher: bioRxiv
+      name: https://doi.org/10.1101/2024.06.04.597485 
+      releaseDate: Jun 6, 2024
+      summary: |
+        - Defined the differentiation trajectory of vascular progenitor cells
+        - Characterized the impact of Klf4 depletion on profibrotic responses using single-cell RNA sequencing
+
+    - publisher: JCI Insight. 2020 Dec 3;5(23):e139445
+      name:  https://doi.org/10.1172/jci.insight.139445
+      releaseDate: Dec 3, 2020
+      summary: |
+        - Identified and characterized a novel smooth muscle-derived vascular progenitor cell population (AdvSca1-SM)
+        - Demonstrated its role in adventitial remodeling through lineage tracing and RNA-seq
+
+    - publisher: Arterioscler Thromb Vasc Biol. 2020 Feb;40(2):394-403
+      name: https://doi.org/10.1161/ATVBAHA.119.313757
+      releaseDate: Feb 1, 2020
+      summary: |
+        - Systemic PTEN elevation mediates protection against Ang II-induced vascular inflammation and fibrosis predominantly through effects in resident vascular cells
+
+    - publisher: J. Biol. Chem. 2015 Oct 2;290(40):24178-89
+      name: https://doi.org/10.1074/jbc.M115.648212 
+      releaseDate: Oct 2, 2015
+      summary: |
+        - Lipids mediate post-transcriptional regulation of HAMP through PKC- and HuR-dependent mechanisms
+
+  references:
+    - name: Raphael A. Nemenoff, Ph.D.
+      email: raphael.nemenoff@cuanschutz.edu
+      relationship: Postdoctoral Mentor
+      summary: |
+        I have had the privilege of mentoring Dr. Lu since he began his postdoctoral training. I am continually impressed by his dedication to scientific inquiry and research excellence.	
+    - name: Karen S. Moulton, M.D.
+      email: karen.moulton@cuanschutz.edu
+      relationship: Postdoctoral Mentor
+      summary: |
+        I have personally worked with Dr. Lu for over 6 years and have observed his enthusiasm, organization and ability to develop new approaches to research problems and to develop new ideas. In addition to his own success, he has become a role model and generous collaborator for other graduate students and postdoctoral fellows in the Weiser-Evans laboratory.
+    - name: Duygu Dee Harrison-Findik, Ph.D.
+      email: dufindik@gmail.com
+      relationship: Ph.D. Mentor
+      summary: |
+        Dr. Lu’s expertise and knowledge of basic biology, signaling, and metabolic pathways and various animal models makes him a valuable resource and an extraordinary researcher. Regarding Dr. Lu’s potential, he has demonstrated all of the traits necessary for a successful and productive research career. His excellent work ethic and attention to detail ensure his observations are well-supported. His writing ability promotes communication necessary forpublishing and grant writing.	
+  projects:
+    - name: Smooth muscle cell-derived vascular progenitor cells in cardiovascular disease
+      description: Investigation of vascular progenitor cell function in cardiovascular remodeling and fibrosis
+      startDate: Oct 17, 2015
+      endDate: ""
+      summary: |
+        - Used lineage tracing mouse models, combined with RNA-seq, scRNA-seq technologies to examine the function of vascular progenitor cells in cardiovascular remodeling
+        - Characterized the role of KLF4 in regulating progenitor cell differentiation and myofibroblast formation
+        - Identified therapeutic targets for cardiovascular fibrosis
+      keywords:
+        - AdvSca1 cells
+        - Vascular remodeling
+        - RNA-seq
+        - Progenitor cells
+        - KLF4
+
+    - name: PTEN protective effects in vascular disease
+      description: Protective effect of PTEN elevation against pathological vascular fibrosis and remodeling
+      startDate: Oct 17, 2015
+      endDate: ""
+      summary: |
+        - Investigated the mechanisms of how genetic and pharmacological up-regulation of Pten gene protect against vascular fibrosis and remodeling
+        - Demonstrated PTEN's role in preventing vascular inflammation and pathological remodeling
+      keywords:
+        - PTEN
+        - Vascular remodeling
+        - Vascular inflammation
+        - Smooth muscle cells
+
+    - name: Lipid and iron metabolism link
+      description: A novel link between lipid and iron metabolism
+      startDate: Sep 1, 2010
+      endDate: Aug 1, 2015
+      summary: |
+        - Characterized molecular mechanisms for the induction of hepcidin expression by two lipid species
+        - Saturated fatty acids induce hepcidin expression by activating the nucleo-cytosolic shuttling of Human Antigen R (HuR)
+        - Discovered that ceramide activates inflammatory signaling pathway, JAK/STAT3
+      keywords:
+        - Lipid metabolism
+        - Iron metabolism
+        - Hepcidin
+        - Post-transcriptional regulation
+
+locale:
+  language: en
+
+layouts:
+  - engine: latex
+    page:
+      margins:
+        top: 2.0cm
+        left: 1.5cm
+        right: 1.5cm
+        bottom: 2.0cm
+      showPageNumbers: true
+    template: moderncv-banking
+    typography:
+      fontSize: 11pt
+  - engine: markdown
+  - engine: html
+    template: calm
+    typography:
+      fontSize: 16px
